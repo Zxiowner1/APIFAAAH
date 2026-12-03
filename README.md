@@ -1,7 +1,15 @@
 # akt
 
+### Installation
+
 ```bash
-pkg install -y git && git clone https://github.com/Zxiowner1/Test.git ~/akt && bash ~/akt/install.sh && akt
+pkg install -y git && git clone [https://github.com/Zxiowner1/Test.git](https://github.com/Zxiowner1/Test.git) ~/akt && bash ~/akt/install.sh && akt
 ```
 
-Run `akt` anytime after.
+### Usage
+
+To run the tool anytime after installation, simply type:
+
+```bash
+akt
+```
